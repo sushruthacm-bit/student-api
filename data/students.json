@@ -1,11 +1,29 @@
 [
   {
-    "id": "1773721778846",
+    "id": "1773763918989",
     "name": "Sush",
     "email": "sush@test.com",
     "course": "CSE",
     "year": 2,
-    "createdAt": "2026-03-17T04:29:38.847Z",
-    "updatedAt": "2026-03-17T04:29:38.847Z"
+    "createdAt": "2026-03-17T16:11:58.989Z",
+    "updatedAt": "2026-03-17T16:11:58.989Z"
+  },
+  {
+    "id": "1773763973028",
+    "name": "Rahul",
+    "email": "rahul@test.com",
+    "course": "ISE",
+    "year": 3,
+    "createdAt": "2026-03-17T16:12:53.028Z",
+    "updatedAt": "2026-03-17T16:12:53.028Z"
+  },
+  {
+    "id": "1773764086090",
+    "name": "Anu",
+    "email": "anu@test.com",
+    "course": "CSE",
+    "year": 2,
+    "createdAt": "2026-03-17T16:14:46.090Z",
+    "updatedAt": "2026-03-17T16:14:46.090Z"
   }
 ]

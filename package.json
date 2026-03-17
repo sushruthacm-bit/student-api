@@ -1,13 +1,22 @@
 {
   "name": "student-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "REST API built using Node.js HTTP module (without Express).",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sushruthacm-bit/student-management-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sushruthacm-bit/student-management-api/issues"
+  },
+  "homepage": "https://github.com/sushruthacm-bit/student-management-api#readme"
 }

@@ -1,3 +1,4 @@
+const url = require("url");
 const {
     createStudent,
     getStudents,
@@ -7,24 +8,27 @@ const {
 } = require("../controllers/studentController");
 
 const handleRoutes = (req, res) => {
-    const [path, queryString] = req.url.split("?");
-    const query = Object.fromEntries(new URLSearchParams(queryString));
+    const parsedUrl = url.parse(req.url, true);
+    const path = parsedUrl.pathname;
+    const query = parsedUrl.query;
 
     // POST /students
-    if (req.method === "POST" && path === "/students") {
+    if (path === "/students" && req.method === "POST") {
         createStudent(req, res);
         return true;
     }
 
     // GET /students
-    if (req.method === "GET" && path === "/students") {
+    if (path === "/students" && req.method === "GET") {
         getStudents(req, res, query);
         return true;
     }
 
-    // /students/:id
-    if (path.startsWith("/students/")) {
-        const id = path.split("/")[2];
+    // Dynamic route: /students/:id
+    const match = path.match(/^\/students\/(\d+)$/);
+
+    if (match) {
+        const id = match[1];
 
         if (req.method === "GET") {
             getStudentById(req, res, id);
